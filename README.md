@@ -1,5 +1,4 @@
-# Pll-45nm-LTSpice-Project
-Project for my electronic systems course.
+Project for my electronic systems course. An analog op-amp for a phase locked loop.
 
 150 kHz 45 nm Analog PLL
 Group project for ECE 3760. Simulated in LTspice using a multiplier phase detector, an active PI loop filter, and a five-stage current-starved ring VCO. My part was designing and characterizing the two-stage op-amp in the loop filter.
